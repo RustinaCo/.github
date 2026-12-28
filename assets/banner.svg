@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Rustina — Pure Rust Mobile Suites &amp; Native AI Tools">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f19"/>
+      <stop offset="55%" stop-color="#141824"/>
+      <stop offset="100%" stop-color="#1c1117"/>
+    </linearGradient>
+    <radialGradient id="rustGlow" cx="18%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#ea580c" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0b0f19" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amberGlow" cx="88%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0b0f19" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="50%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="18" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#gridPattern)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#rustGlow)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#amberGlow)"/>
+
+  <!-- Subtle border -->
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.5"/>
+
+  <!-- Geometric Emblem -->
+  <g transform="translate(88, 92)">
+    <rect x="0" y="0" width="128" height="128" rx="28" fill="#181c28" stroke="url(#accentLine)" stroke-width="2.5"/>
+    <circle cx="64" cy="64" r="42" fill="none" stroke="#f97316" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="10 6"/>
+    <polygon points="64,26 98,45 98,83 64,102 30,83 30,45" fill="url(#badgeGrad)" fill-opacity="0.16" stroke="url(#accentLine)" stroke-width="2.5" stroke-linejoin="round"/>
+    <text x="64" y="77" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#ffffff" letter-spacing="-1">R</text>
+  </g>
+
+  <!-- Main Wordmark & Subtitle -->
+  <g transform="translate(248, 108)">
+    <text x="0" y="0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#fb923c" letter-spacing="3.5">OPEN-SOURCE RUST ENGINEERING</text>
+    <text x="0" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="#f8fafc" letter-spacing="-1">Rustina</text>
+    <text x="0" y="92" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#cbd5e1">Pure Rust mobile ports &amp; native AI systems — fast, offline, zero bloat.</text>
+  </g>
+
+  <!-- Feature Pills -->
+  <g transform="translate(248, 228)">
+    <rect x="0" y="0" width="224" height="34" rx="17" fill="#f97316" fill-opacity="0.15" stroke="#f97316" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="112" y="22" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#fed7aa">ArtCraft Android Suites</text>
+
+    <rect x="238" y="0" width="196" height="34" rx="17" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="336" y="22" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#bae6fd">Office · Photo · CAD</text>
+
+    <rect x="448" y="0" width="206" height="34" rx="17" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="551" y="22" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#a7f3d0">Pure Rust CPU Inference</text>
+
+    <rect x="668" y="0" width="142" height="34" rx="17" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="739" y="22" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ddd6fe">100% Open Source</text>
+  </g>
+
+  <!-- Right-side Accent Dots -->
+  <g transform="translate(1090, 48)" opacity="0.5">
+    <circle cx="0" cy="0" r="3" fill="#f97316"/>
+    <circle cx="20" cy="0" r="3" fill="#fb923c"/>
+    <circle cx="40" cy="0" r="3" fill="#fbbf24"/>
+    <circle cx="0" cy="20" r="3" fill="#fb923c" opacity="0.6"/>
+    <circle cx="20" cy="20" r="3" fill="#fbbf24" opacity="0.6"/>
+    <circle cx="40" cy="20" r="3" fill="#ffffff" opacity="0.35"/>
+  </g>
+</svg>
