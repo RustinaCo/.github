@@ -8,6 +8,7 @@
 
 [![Rustina Office v2.0.0](https://img.shields.io/badge/Rustina_Office-v2.0.0_Released-2563eb?style=for-the-badge&logo=android&logoColor=white)](https://github.com/RustinaCo/Office/releases/latest)
 [![Rustina CaDroid v1.0.0](https://img.shields.io/badge/Rustina_CaDroid-v1.0.0_Released-e5242b?style=for-the-badge&logo=android&logoColor=white)](https://github.com/RustinaCo/Autocad/releases/latest)
+[![Rustina Photos v1.0.0](https://img.shields.io/badge/Rustina_Photos-v1.0.0_Released-0E7EE8?style=for-the-badge&logo=android&logoColor=white)](https://github.com/RustinaCo/Photoshop/releases/latest)
 [![Office Stars](https://img.shields.io/github/stars/RustinaCo/Office?style=for-the-badge&logo=github&label=Office%20Stars&color=f59e0b)](https://github.com/RustinaCo/Office)
 [![rust-llama Beta](https://img.shields.io/badge/rust--llama-Beta-10b981?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/RustinaCo/llama.rs)
 [![Pure Rust](https://img.shields.io/badge/Built_With-Pure_Rust-b7410e?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
@@ -36,7 +37,7 @@ Our primary mission is bringing the **ArtCraft** open-source Rust desktop applic
 | Status | Rustina App | Upstream Engine | Description & Capabilities | Links |
 | :---: | :--- | :--- | :--- | :--- |
 | ✅ **Released (`v2.0.0`)** | **Rustina Office** | [WordCraft](https://github.com/storytold/wordcraft) · [GridCraft](https://github.com/storytold/gridcraft) · [DeckCraft](https://github.com/storytold/deckcraft) | Complete **Android Office Suite** (**Write** for Word `.docx`, **Tables** for Excel `.xlsx`, **Slides** for PowerPoint `.pptx`). **100% offline** with **zero internet permission**, full ribbon UI, 500+ spreadsheet formulas, charts, animations, PDF export, and automatic 8"+ tablet desktop mode. | [**Repository**](https://github.com/RustinaCo/Office) · [**Download APKs**](https://github.com/RustinaCo/Office/releases/latest) |
-| 🚧 **In Development** | **Rustina Photo** | [PhotoCraft](https://github.com/storytold/photocraft) | Bringing ArtCraft's clean-room, pure-Rust **Photoshop-class photo & raster editor** to Android with touch-native layers, brushes, masks, and filters. | *Coming Soon* |
+| ✅ **Released (`v1.0.0`)** | **Rustina Photos** | [PhotoCraft](https://github.com/storytold/photocraft) | Free, lightweight, **Photoshop-class layered image editor for Android 8+**. **100% offline** with **zero permissions** and **no ads**, Vulkan GPU canvas, PSD/PSB/PNG/JPG/RAW support, 14 real desktop panels, pinch-zoom brush guard, 22 Persian/Arabic RTL fonts, and illustrated EN/FA PDF guides. | [**Repository**](https://github.com/RustinaCo/Photoshop) · [**Download APKs**](https://github.com/RustinaCo/Photoshop/releases/latest) |
 | ✅ **Released (`v1.0.0`)** | **Rustina CaDroid** | [CADCraft](https://github.com/storytold/cadcraft) | Free, lightweight, **AutoCAD-class 2D CAD drafting app for Android 8+**. **100% offline** with **zero permissions** and **no ads**, DXF/DWG/SVG/PDF support, floating precision crosshair, magnetic 26 dp OSNAP, partial deselection, 83 tools, 22 Persian/Arabic RTL fonts, and illustrated EN/FA PDF guides. | [**Repository**](https://github.com/RustinaCo/Autocad) · [**Download APKs**](https://github.com/RustinaCo/Autocad/releases/latest) |
 
 ---
@@ -72,7 +73,7 @@ Rustina (`RustinaCo`) is founded and directed by **Sina Khanzadeh** ([@programme
 
 ## Get Involved
 
-- ⭐ **Star our repositories** ([`RustinaCo/Office`](https://github.com/RustinaCo/Office), [`RustinaCo/Autocad`](https://github.com/RustinaCo/Autocad), [`RustinaCo/llama.rs`](https://github.com/RustinaCo/llama.rs)) to support pure-Rust mobile and AI software.
-- 📱 **Try Rustina Office & Rustina CaDroid on Android** — grab signed APKs from [Office v2.0.0](https://github.com/RustinaCo/Office/releases/latest) or [CaDroid v1.0.0](https://github.com/RustinaCo/Autocad/releases/latest).
-- 🐛 **Report bugs or test beta builds** — open an issue or join [Discussions](https://github.com/RustinaCo/Office/discussions) to help shape upcoming releases like **Rustina Photo**.
+- ⭐ **Star our repositories** ([`RustinaCo/Office`](https://github.com/RustinaCo/Office), [`RustinaCo/Autocad`](https://github.com/RustinaCo/Autocad), [`RustinaCo/Photoshop`](https://github.com/RustinaCo/Photoshop), [`RustinaCo/llama.rs`](https://github.com/RustinaCo/llama.rs)) to support pure-Rust mobile and AI software.
+- 📱 **Try Rustina Office, CaDroid & Photos on Android** — grab signed APKs from [Office v2.0.0](https://github.com/RustinaCo/Office/releases/latest), [CaDroid v1.0.0](https://github.com/RustinaCo/Autocad/releases/latest), or [Photos v1.0.0](https://github.com/RustinaCo/Photoshop/releases/latest).
+- 🐛 **Report bugs or test beta builds** — open an issue or join [Discussions](https://github.com/RustinaCo/Office/discussions) to help shape future releases across the Rustina suite.
 - 🤝 **Contribute** — see our organization [Contributing Guide](https://github.com/RustinaCo/.github/blob/main/CONTRIBUTING.md) and [Security Policy](https://github.com/RustinaCo/.github/blob/main/SECURITY.md).
